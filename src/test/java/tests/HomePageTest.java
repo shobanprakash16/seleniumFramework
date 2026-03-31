@@ -15,6 +15,7 @@ public class HomePageTest extends BaseTest {
 	}
 
 	@Test
+	//Test case: verify home page title
 	public void homePageTitleTest() {
 		String homePageActTitle = homePage.getHomePageTitle();
 		Assert.assertEquals(homePageActTitle, AppConstants.HOME_PAGE_TITLE);
